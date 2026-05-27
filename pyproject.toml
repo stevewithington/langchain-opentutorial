@@ -62,7 +62,7 @@ langchain-chroma = "^0.2.0"
 olefile = "^0.47"
 pdf2image = "^1.17.0"
 beautifulsoup4 = "^4.12.3"
-mlx = {version = "^0.22.0", markers = "sys_platform == 'darwin'"}
+mlx = {version = "^0.29.4", markers = "sys_platform == 'darwin'"}
 mlx-lm = {version = "^0.21.1", markers = "sys_platform == 'darwin'"}
 psycopg-binary = "^3.2.7"
 psycopg = "^3.2.7"
